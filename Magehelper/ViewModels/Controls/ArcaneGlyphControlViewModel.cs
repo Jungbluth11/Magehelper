@@ -96,8 +96,8 @@ public partial class ArcaneGlyphControlViewModel : ObservableObject, IRecipient<
     [RelayCommand]
     private void Reactivate()
     {
-        Core.Core.Instance.ArcaneGlyphs!.Reactivate(_guid);
-        int newDuration = (int)Core.Core.Instance.ArcaneGlyphs![_guid].Duration!;
+        Core.Instance.ArcaneGlyphs!.Reactivate(_guid);
+        int newDuration = (int)Core.Instance.ArcaneGlyphs![_guid].Duration!;
         SetDuration(newDuration);
 
         WeakReferenceMessenger.Default.Send(new ArcaneGlyphDurationChangedMessage(_guid, newDuration));

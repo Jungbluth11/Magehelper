@@ -1,11 +1,11 @@
-﻿<TabViewItem
+<TabViewItem
     x:Class="Magehelper.Views.Tabs.TabFlameSword"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:converters="clr-namespace:CommunityToolkit.WinUI.UI.Converters;assembly=CommunityToolkit.WinUI.UI"
+    xmlns:converters="using:CommunityToolkit.WinUI.UI.Converters"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    xmlns:vm="clr-namespace:Magehelper.ViewModels.Tabs"
+    xmlns:vm="using:Magehelper.ViewModels.Tabs"
     Header="Flammenschwert"
     IsClosable="False"
     mc:Ignorable="d">

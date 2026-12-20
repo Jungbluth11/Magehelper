@@ -1,15 +1,16 @@
+global using System.Collections;
 global using System.Collections.Immutable;
 global using System.Collections.ObjectModel;
 global using System.Collections.Specialized;
 global using System.ComponentModel;
 global using System.Text.Json;
+global using System.Xml;
 global using CommunityToolkit.Mvvm.ComponentModel;
 global using CommunityToolkit.Mvvm.Input;
 global using CommunityToolkit.Mvvm.Messaging;
 global using CommunityToolkit.Mvvm.Messaging.Messages;
 global using DSAUtils;
 global using DSAUtils.HeldentoolInterop;
-global using Magehelper.Core;
 global using Magehelper.Helper;
 global using Magehelper.Messages;
 global using Magehelper.Models;

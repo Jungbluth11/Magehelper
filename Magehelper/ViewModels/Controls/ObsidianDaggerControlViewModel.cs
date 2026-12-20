@@ -6,7 +6,7 @@ public partial class ObsidianDaggerControlViewModel : ObservableObject, IRecipie
 
     public ObsidianDaggerControlViewModel()
     {
-        _obsidianDagger = Core.Core.Instance.ObsidianDagger!;
+        _obsidianDagger = Core.Instance.ObsidianDagger!;
         WeakReferenceMessenger.Default.Register(this);
     }
 

@@ -22,12 +22,11 @@
       https://aka.platform.uno/singleproject-features
     -->
     <UnoFeatures>
-      Lottie;
       Hosting;
       Toolkit;
       Mvvm;
       ThemeService;
-      SkiaRenderer;
+      Skia;
     </UnoFeatures>
   </PropertyGroup>
   <ItemGroup>
@@ -37,9 +36,6 @@
     <PackageReference Include="UnoGroupBox" />
     <PackageReference Include="Velopack" />
     <PackageReference Include="WinUI.TableView" />
-  </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\MagehelperCore\MagehelperCore.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="DSAUtils">
@@ -62,6 +58,27 @@
   </ItemGroup>
   <ItemGroup>
     <None Update="BaseSettings\appSettings.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="BaseSettings\boneCub.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="BaseSettings\bowl.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="BaseSettings\crystalBall.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="BaseSettings\obsidianDagger.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="BaseSettings\petData.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="BaseSettings\ringOfLife.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="BaseSettings\staff.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
     <None Update="BaseSettings\tabSettings.json">

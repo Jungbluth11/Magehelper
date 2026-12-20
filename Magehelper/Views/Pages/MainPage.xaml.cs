@@ -6,7 +6,7 @@ namespace Magehelper.Views.Pages;
 public sealed partial class MainPage : Page, IRecipient<CharacterLoadedMessage>, IRecipient<FileActionMessage>
 {
     private readonly ApplicationDataContainer _localSettings = ApplicationData.Current.LocalSettings;
-    private readonly Core.Core _core = Core.Core.Instance;
+    private readonly Core _core = Core.Instance;
     private readonly List<string> _loadedTabs = [];
     private ApplicationView View => ApplicationView.GetForCurrentView();
     private MainPageViewModel ViewModel => (MainPageViewModel)DataContext;

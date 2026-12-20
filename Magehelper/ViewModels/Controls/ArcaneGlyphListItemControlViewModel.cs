@@ -57,7 +57,7 @@ public partial class ArcaneGlyphListItemControlViewModel : ObservableObject, IRe
     [RelayCommand]
     private void Delete()
     {
-        Core.Core.Instance.ArcaneGlyphs!.Remove(Guid);
+        Core.Instance.ArcaneGlyphs!.Remove(Guid);
         WeakReferenceMessenger.Default.Send(new DeleteArcaneGlyphMessage(this));
     }
 }

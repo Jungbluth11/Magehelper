@@ -1,4 +1,4 @@
-using Timer = Magehelper.Core.Timer;
+using Timer = Magehelper.Models.Timer;
 
 namespace Magehelper.ViewModels.Tabs;
 
@@ -13,7 +13,7 @@ public partial class TabTimerViewModel : ObservableObject,
 
     public TabTimerViewModel()
     {
-        _timers = Core.Core.Instance.Timers ?? [];
+        _timers = Core.Instance.Timers ?? [];
         LoadTabContents();
         WeakReferenceMessenger.Default.RegisterAll(this);
     }

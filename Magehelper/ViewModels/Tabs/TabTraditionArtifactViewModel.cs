@@ -5,7 +5,7 @@ public partial class TabTraditionArtifactViewModel : ObservableObject,
     IRecipient<AddTraditionArtifactMessage>,
     IRecipient<DeleteTraditionArtifactMessage>
 {
-    private readonly Core.Core _core = Core.Core.Instance;
+    private readonly Core _core = Core.Instance;
     [ObservableProperty] private bool _canAddArtifact = true;
     [ObservableProperty] private string _tabName = "Traditionsartefakt";
 

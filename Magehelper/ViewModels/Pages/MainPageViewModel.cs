@@ -5,7 +5,7 @@ public partial class MainPageViewModel : ObservableObject
     public bool CanLoadCharacterFromTool => HeldentoolInterop.IsInstalled();
     [ObservableProperty] private string _loadedCharacter = string.Empty;
     public Settings Settings => Settings.Instance;
-    private readonly Core.Core _core = Core.Core.Instance;
+    private readonly Core _core = Core.Instance;
 
     public MainPageViewModel()
     {

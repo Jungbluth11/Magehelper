@@ -1,13 +1,13 @@
-﻿<Page
+<Page
     x:Class="Magehelper.Views.Pages.ArcaneGlyphGeneratorPage"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:c="clr-namespace:CommunityToolkit.WinUI.UI.Controls;assembly=CommunityToolkit.WinUI.UI.Controls.Primitives"
-    xmlns:controls="clr-namespace:Magehelper.Views.Controls"
+    xmlns:c="using:CommunityToolkit.WinUI.UI.Controls"
+    xmlns:controls="using:Magehelper.Views.Controls"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-    xmlns:gb="clr-namespace:UnoGroupBox;assembly=UnoGroupBox"
+    xmlns:gb="using:UnoGroupBox"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    xmlns:viewModel="clr-namespace:Magehelper.ViewModels.Pages"
+    xmlns:viewModel="using:Magehelper.ViewModels.Pages"
     Background="{ThemeResource ApplicationPageBackgroundThemeBrush}"
     mc:Ignorable="d">
     <Page.DataContext>

@@ -23,9 +23,10 @@
         <Border
             Grid.Row="2"
             Margin="10"
+            Background="#FF7F7F"
             BorderBrush="Red"
             Visibility="{Binding IsErrorVisible, Converter={StaticResource BoolToVisibilityConverter}}">
-            <TextBlock Background="#FF7F7F" Text="{Binding ErrorText}" />
+            <TextBlock Text="{Binding ErrorText}" />
         </Border>
     </Grid>
 </ContentDialog>

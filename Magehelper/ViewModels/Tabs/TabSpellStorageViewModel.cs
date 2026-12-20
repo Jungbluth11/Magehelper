@@ -2,7 +2,7 @@ namespace Magehelper.ViewModels.Tabs;
 
 public partial class TabSpellStorageViewModel : ObservableObject, IRecipient<FileActionMessage>, IRecipient<EnableTabMessage>
 {
-    private readonly Core.Core _core = Core.Core.Instance;
+    private readonly Core _core = Core.Instance;
     [ObservableProperty]
     private bool _isSpellStorageEnabled;
     [ObservableProperty]

@@ -1,12 +1,12 @@
-﻿<ContentDialog
+<ContentDialog
     x:Class="Magehelper.Views.Dialogs.AddPetSpellDialog"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-    xmlns:gb="clr-namespace:UnoGroupBox;assembly=UnoGroupBox"
+    xmlns:gb="using:UnoGroupBox"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    xmlns:t="clr-namespace:WinUI.TableView;assembly=WinUI.TableView"
-    xmlns:vm="clr-namespace:Magehelper.ViewModels.Dialogs"
+    xmlns:t="using:WinUI.TableView"
+    xmlns:vm="using:Magehelper.ViewModels.Dialogs"
     Title="Vertrautenzauber hinzufügen"
     CloseButtonText="Abbrechen"
     PrimaryButtonCommand="{Binding SubmitCommand}"

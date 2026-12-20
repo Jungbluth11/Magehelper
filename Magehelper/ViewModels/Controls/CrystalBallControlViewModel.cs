@@ -9,7 +9,7 @@ public class CrystalBallControlViewModel : IRecipient<AddArtifactSpellDialogMess
 
     public CrystalBallControlViewModel()
     {
-        _crystalBall = Core.Core.Instance.CrystalBall!;
+        _crystalBall = Core.Instance.CrystalBall!;
         WeakReferenceMessenger.Default.Register(this);
     }
 
