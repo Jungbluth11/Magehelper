@@ -1,0 +1,19 @@
+<Project Sdk="Uno.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net10.0-desktop</TargetFramework>
+        <IsTestProject>true</IsTestProject>
+        <IsPackable>false</IsPackable>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Microsoft.NET.Test.Sdk" />
+        <PackageReference Include="NUnit" />
+        <PackageReference Include="NUnit3TestAdapter" />
+        <ProjectReference Include="..\Magehelper\Magehelper.csproj" />
+        <Reference Include="DSAUtils">
+            <HintPath>..\DSAUtils.dll</HintPath>
+        </Reference>
+        <None Include="..\Magehelper\Views\**\*.xaml"
+              Link="ViewSources\%(RecursiveDir)%(Filename)%(Extension)"
+              CopyToOutputDirectory="PreserveNewest" />
+    </ItemGroup>
+</Project>

@@ -8,7 +8,7 @@ public partial class RingOfLifeControlViewModel : ObservableObject, IRecipient<A
 
     public RingOfLifeControlViewModel()
     {
-        _ringOfLife = Core.Core.GetInstance().RingOfLife!;
+        _ringOfLife = Core.Instance.RingOfLife!;
         WeakReferenceMessenger.Default.Register(this);
     }
 

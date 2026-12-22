@@ -1,9 +1,9 @@
-﻿<Page
+<Page
     x:Class="Magehelper.Views.Pages.MainPage"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:utu="clr-namespace:Uno.Toolkit.UI;assembly=Uno.Toolkit.WinUI"
-    xmlns:vm="clr-namespace:Magehelper.ViewModels.Pages"
+    xmlns:utu="using:Uno.Toolkit.UI"
+    xmlns:vm="using:Magehelper.ViewModels.Pages"
     Background="{ThemeResource ApplicationPageBackgroundThemeBrush}"
     Loaded="MainPage_OnLoaded">
     <Page.DataContext>

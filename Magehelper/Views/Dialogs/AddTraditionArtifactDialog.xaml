@@ -1,9 +1,9 @@
-﻿<ContentDialog
+<ContentDialog
     x:Class="Magehelper.Views.Dialogs.AddTraditionArtifactDialog"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:converters="clr-namespace:CommunityToolkit.WinUI.UI.Converters;assembly=CommunityToolkit.WinUI.UI"
-    xmlns:vm="clr-namespace:Magehelper.ViewModels.Dialogs"
+    xmlns:converters="using:CommunityToolkit.WinUI.UI.Converters"
+    xmlns:vm="using:Magehelper.ViewModels.Dialogs"
     Title="Traditionsartefakt hinzufügen"
     CloseButtonText="Abbrechen"
     Loaded="AddTraditionArtifactDialog_OnLoaded"
